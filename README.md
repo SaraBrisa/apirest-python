@@ -12,6 +12,7 @@ acesse a pasta de destino do projeto e execute um git clone:
 ###criar o ambiente virtual vamos utilizar a biblioteca venv, para criar o ambiente, utilize o comando abaixo:
 
 -- python -m venv myvenv 
+
 ativar o ambiente virtual: 
 
 -- source ./venv/Scripts/activate

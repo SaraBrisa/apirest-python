@@ -13,8 +13,8 @@ POST http://localhost:5000/agenda
 Content-Type: application/json
 
 {
-  "celular": "16-1111-2222",
-  "nome": "Sara"
+  "celular": "16-88891-1111",
+  "nome": "carlos"
 }
 
 ###
