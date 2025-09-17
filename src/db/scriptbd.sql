@@ -10,7 +10,7 @@ USE agendai;
 --);
 
 CREATE TABLE users (
-    id INT NOT NULL AUTO_INCREMENT,
+    id INT NOT NULL IDENTITY(1,1),
     login VARCHAR(60) NOT NULL UNIQUE,
     password VARCHAR(250) NOT NULL,
     active BIT DEFAULT(1),
@@ -18,7 +18,7 @@ CREATE TABLE users (
 );
 
 CREATE TABLE contacts (
-    id INT NOT NULL AUTO_INCREMENT,
+    id INT NOT NULL IDENTITY(1,1),
     nome VARCHAR(60) NOT NULL,
     apelido VARCHAR(30) NOT NULL,
     email VARCHAR(250) NOT NULL,
